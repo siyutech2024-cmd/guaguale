@@ -12,5 +12,6 @@
     "tycoon": "https://pplayergame.itch.io/scratch-tycoon-tycoon",
     "supreme": "https://pplayergame.itch.io/scratch-tycoon-supreme",
     "fx": "https://pplayergame.itch.io/scratch-tycoon-extra-fx"
-  }
+  },
+  "stripe": true
 }
